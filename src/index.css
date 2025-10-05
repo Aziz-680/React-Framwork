@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+.active {
+    background-color:#45556C;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.facebook {
+    background-color:#006aff;
+    padding: 10px 15px;
+    border-radius: 99px;
+}
+
+.xtwit {
+    background-color:#000000;
+    padding: 10px 15px;
+    border-radius: 99px;
+}
+
+.linkedin {
+    background-color:#003a8a;
+    padding: 10px 15px;
+    border-radius: 99px;
+}
+.youtube {
+    background-color:#ff0000;
+    padding: 10px 15px;
+    border-radius: 99px;
+}
+
+#root {
+    background-color: aquamarine;
+}
